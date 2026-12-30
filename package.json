@@ -1,0 +1,13 @@
+{
+  "name": "ai-skin-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Skin Intelligence & Personalized Skincare Planner",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "frontend": "npm --prefix frontend run dev",
+    "preview": "npm --prefix frontend run preview",
+    "install:frontend": "npm --prefix frontend install"
+  }
+}
